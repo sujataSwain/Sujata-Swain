@@ -4,7 +4,7 @@
 ---
 
 ### 👩‍💻 About Me
-- 🎓 B.Tech Computer Science Student  
+- 🎓  Computer Science Student  
 - 🌱 Currently learning **Full Stack Development**  
 - 💻 Interested in **Web Development, AI, and IoT**  
 - 🚀 Love building real-world tech projects  
